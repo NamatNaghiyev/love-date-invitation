@@ -313,7 +313,7 @@ h1 em, h2 em { color: var(--pink); font-weight: 700; }
 
 .field small { color: #ad969e; font-weight: 600; }
 
-.field input[type="date"], .field textarea {
+.field input[type="date"], .field input[type="time"], .field textarea {
   width: 100%;
   min-height: 55px;
   border: 1px solid var(--line);
@@ -324,6 +324,11 @@ h1 em, h2 em { color: var(--pink); font-weight: 700; }
   background: #fffafa;
   font-size: 15px;
   transition: border 180ms ease, box-shadow 180ms ease;
+}
+
+.field input[type="time"] + small {
+  display: block;
+  margin: 7px 5px 0;
 }
 
 .field textarea { min-height: 90px; padding-top: 14px; resize: vertical; line-height: 1.5; }
