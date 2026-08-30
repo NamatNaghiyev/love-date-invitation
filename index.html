@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fff8f7" />
+    <meta
+      name="description"
+      content="Sənin üçün hazırlanmış balaca, romantik bir dəvət."
+    />
+    <title>Sənə balaca bir sualım var 💌</title>
+    <link rel="icon" href="/assets/heart.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/config.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient ambient--one" aria-hidden="true"></div>
+    <div class="ambient ambient--two" aria-hidden="true"></div>
+
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Ana səhifə">
+          <span class="brand__mark">♥</span>
+          <span class="brand__text">yalnız ikimiz</span>
+        </a>
+        <span class="private-note"><span></span> Sənə özəl</span>
+      </header>
+
+      <section class="experience" aria-live="polite">
+        <div class="progress" aria-label="Dəvət mərhələləri">
+          <span class="progress__dot is-active"></span>
+          <span class="progress__dot"></span>
+          <span class="progress__dot"></span>
+          <span class="progress__dot"></span>
+        </div>
+
+        <article class="screen is-active" data-screen="invite">
+          <div class="illustration illustration--invite" aria-hidden="true">
+            <span class="orbit orbit--one">✦</span>
+            <span class="orbit orbit--two">♡</span>
+            <div class="love-letter">
+              <span class="love-letter__flap"></span>
+              <span class="love-letter__heart">♥</span>
+            </div>
+          </div>
+
+          <p class="eyebrow">BALACA BİR SUALIM VAR</p>
+          <h1>Mənimlə bir görüşə<br /><em>çıxarsan?</em></h1>
+          <p class="lead">
+            Bu balaca səhifəni yalnız sənin üçün hazırladım. Cavabın ürəyimcə olsa,
+            davamında planı birlikdə seçəcəyik.
+          </p>
+
+          <div class="invite-actions" id="invite-actions">
+            <button class="button button--primary" id="yes-button" type="button">
+              Əlbəttə, hə! <span>♥</span>
+            </button>
+            <button class="button button--ghost button--no" id="no-button" type="button">
+              Yox
+            </button>
+          </div>
+          <p class="microcopy">Kiçik ipucu: düzgün cavab çəhrayı düymədir 😌</p>
+        </article>
+
+        <article class="screen" data-screen="date">
+          <div class="mini-icon" aria-hidden="true">📅</div>
+          <p class="eyebrow">İNDİ ƏSAS MƏSƏLƏ</p>
+          <h2>Nə vaxt boşsan,<br /><em>gözəlim?</em></h2>
+          <p class="lead lead--small">Sən günü seç, qalan hər şeyi mən həll edəcəyəm.</p>
+
+          <form class="form-card" id="date-form">
+            <label class="field">
+              <span>Tarix</span>
+              <input id="date-input" type="date" required />
+            </label>
+
+            <fieldset class="field fieldset">
+              <legend>Saat</legend>
+              <div class="choice-row choice-row--time">
+                <label class="choice-pill"><input type="radio" name="time" value="18:30" required /><span>18:30</span></label>
+                <label class="choice-pill"><input type="radio" name="time" value="19:30" /><span>19:30</span></label>
+                <label class="choice-pill"><input type="radio" name="time" value="20:30" /><span>20:30</span></label>
+              </div>
+            </fieldset>
+
+            <button class="button button--primary button--full" type="submit">
+              Yeməyi seçək <span>→</span>
+            </button>
+          </form>
+        </article>
+
+        <article class="screen" data-screen="food">
+          <div class="mini-icon" aria-hidden="true">🍓</div>
+          <p class="eyebrow">ƏN DADLI HİSSƏ</p>
+          <h2>Ürəyin nə<br /><em>istəyir?</em></h2>
+          <p class="lead lead--small">Burada tam söz sahibi sənsən. Birini seç.</p>
+
+          <form id="food-form">
+            <div class="food-grid">
+              <label class="food-card">
+                <input type="radio" name="food" value="Pizza" required />
+                <span class="food-card__emoji">🍕</span><span>Pizza</span>
+              </label>
+              <label class="food-card">
+                <input type="radio" name="food" value="Sushi" />
+                <span class="food-card__emoji">🍣</span><span>Sushi</span>
+              </label>
+              <label class="food-card">
+                <input type="radio" name="food" value="Burger" />
+                <span class="food-card__emoji">🍔</span><span>Burger</span>
+              </label>
+              <label class="food-card">
+                <input type="radio" name="food" value="Şirniyyat və qəhvə" />
+                <span class="food-card__emoji">🍰</span><span>Şirniyyat</span>
+              </label>
+              <label class="food-card food-card--wide">
+                <input type="radio" name="food" value="Sürpriz — sən seç" />
+                <span class="food-card__emoji">🎁</span><span>Sürpriz et, sən seç</span>
+              </label>
+            </div>
+
+            <label class="field field--note">
+              <span>Mənə balaca bir qeyd <small>(istəyə görə)</small></span>
+              <textarea id="note-input" maxlength="280" placeholder="Məsələn: dəniz kənarı olsa lap gözəl olar..."></textarea>
+            </label>
+
+            <button class="button button--primary button--full" type="submit">
+              Planı hazırla <span>♥</span>
+            </button>
+          </form>
+        </article>
+
+        <article class="screen" data-screen="success">
+          <div class="success-badge" aria-hidden="true"><span>♥</span></div>
+          <p class="eyebrow">RƏSMİDİR!</p>
+          <h2>Bu görüş artıq<br /><em>bizimdir.</em></h2>
+          <p class="lead lead--small" id="success-message">Səni görəcəyim üçün indidən həyəcanlıyam.</p>
+
+          <div class="plan-card">
+            <div class="plan-card__stamp">DATE<br />NIGHT</div>
+            <div class="plan-row">
+              <span class="plan-row__icon">◷</span>
+              <div><small>NƏ VAXT</small><strong id="plan-date">—</strong></div>
+            </div>
+            <div class="plan-row">
+              <span class="plan-row__icon">♡</span>
+              <div><small>NƏ YEMƏK</small><strong id="plan-food">—</strong></div>
+            </div>
+            <div class="plan-row plan-row--note" id="plan-note-row" hidden>
+              <span class="plan-row__icon">✎</span>
+              <div><small>SƏNİN QEYDİN</small><strong id="plan-note">—</strong></div>
+            </div>
+          </div>
+
+          <p class="save-state" id="save-state" role="status"></p>
+          <div class="success-actions">
+            <button class="button button--primary button--full" id="share-button" type="button">
+              Planı paylaş <span>↗</span>
+            </button>
+            <button class="text-button" id="restart-button" type="button">Yenidən bax</button>
+          </div>
+          <p class="signature">Səninlə hər plan gözəldir. <span>♥</span></p>
+        </article>
+      </section>
+
+      <footer>Sevgi ilə hazırlandı <span>♥</span></footer>
+    </main>
+
+    <div class="toast" id="toast" role="status">Plan köçürüldü ✓</div>
+    <div class="confetti" id="confetti" aria-hidden="true"></div>
+  </body>
+</html>
