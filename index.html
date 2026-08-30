@@ -67,7 +67,7 @@
           <div class="mini-icon" aria-hidden="true">📅</div>
           <p class="eyebrow">İNDİ ƏSAS MƏSƏLƏ</p>
           <h2>Nə vaxt boşsan,<br /><em>gözəlim?</em></h2>
-          <p class="lead lead--small">Sən günü seç, qalan hər şeyi mən həll edəcəyəm.</p>
+          <p class="lead lead--small">Sən günü və saatı seç, qalan hər şeyi mən həll edəcəyəm.</p>
 
           <form class="form-card" id="date-form">
             <label class="field">
@@ -75,14 +75,11 @@
               <input id="date-input" type="date" required />
             </label>
 
-            <fieldset class="field fieldset">
-              <legend>Saat</legend>
-              <div class="choice-row choice-row--time">
-                <label class="choice-pill"><input type="radio" name="time" value="18:30" required /><span>18:30</span></label>
-                <label class="choice-pill"><input type="radio" name="time" value="19:30" /><span>19:30</span></label>
-                <label class="choice-pill"><input type="radio" name="time" value="20:30" /><span>20:30</span></label>
-              </div>
-            </fieldset>
+            <label class="field">
+              <span>Saat</span>
+              <input id="time-input" name="time" type="time" step="300" required />
+              <small>Sənə uyğun olan saatı seç ✨</small>
+            </label>
 
             <button class="button button--primary button--full" type="submit">
               Yeməyi seçək <span>→</span>
