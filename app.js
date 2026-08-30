@@ -47,11 +47,31 @@ function setMinimumDate() {
 
 function formatDate(dateString) {
   const parsed = new Date(`${dateString}T12:00:00`);
-  return new Intl.DateTimeFormat("az-AZ", {
-    weekday: "long",
-    day: "numeric",
-    month: "long",
-  }).format(parsed);
+  const weekdays = [
+    "bazar",
+    "bazar ertəsi",
+    "çərşənbə axşamı",
+    "çərşənbə",
+    "cümə axşamı",
+    "cümə",
+    "şənbə",
+  ];
+  const months = [
+    "yanvar",
+    "fevral",
+    "mart",
+    "aprel",
+    "may",
+    "iyun",
+    "iyul",
+    "avqust",
+    "sentyabr",
+    "oktyabr",
+    "noyabr",
+    "dekabr",
+  ];
+
+  return `${weekdays[parsed.getDay()]}, ${parsed.getDate()} ${months[parsed.getMonth()]}`;
 }
 
 function planText() {
