@@ -158,8 +158,9 @@ noButton.addEventListener("click", dodgeNoButton);
 document.querySelector("#date-form").addEventListener("submit", (event) => {
   event.preventDefault();
   const data = new FormData(event.currentTarget);
+  const selectedTime = data.get("time");
   state.date = dateInput.value;
-  state.time = String(data.get("time"));
+  state.time = selectedTime ? String(selectedTime) : "";
   if (state.date && state.time) showScreen(2);
 });
 
